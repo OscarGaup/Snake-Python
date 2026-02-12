@@ -135,6 +135,7 @@ def game_loop():
 
     wn.ontimer(game_loop, 100)
 
+
 def reset_game():
     global score
     time.sleep(1)
